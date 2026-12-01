@@ -1,0 +1,191 @@
+.songded {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+
+    overflow: hidden auto;
+}
+
+.songded.show {
+    display: flex;
+}
+
+/* SONG PAPER */
+.song-paper {
+    position: relative;
+    width: 100%;
+    max-width: 350px;
+
+    margin: auto;
+    padding: 20px;
+
+    background: #eee5d2;
+    color: #3e4937;
+    border: 1px solid #c9bfa8;
+    box-shadow: 8px 12px 30px rgba(0, 0, 0, 0.25);
+
+    transform: rotate(-1deg);
+}
+
+/* TITLE */
+.song-paper h2 {
+    font-family: "Caveat", cursive;
+    font-size: 17px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.song-paper > p {
+    margin: 0 0 12px;
+    font-family: "Caveat", cursive;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* CLOSE BUTTON */
+#close-song {
+    position: absolute;
+    top: 7px;
+    right: 10px;
+    z-index: 1000;
+
+    display: flex;
+    width: 25px;
+    height: 25px;
+
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    color: #526347;
+    font-size: 21px;
+    cursor: pointer;
+}
+
+/* SONG FORM */
+#song-form {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+#song-form label {
+    font-family: "Caveat", cursive;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+#song-form input,
+#song-form textarea {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 8px;
+
+    border: 1px solid #c9bfa8;
+    background: rgba(255, 255, 255, 0.5);
+    color: #3e4937;
+    font: inherit;
+    font-size: 12px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+#song-form input:focus,
+#song-form textarea:focus {
+    border-color: #789664;
+}
+
+#song-form textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+/* SUBMIT BUTTON */
+.song-submit {
+    margin-top: 7px;
+    padding: 8px;
+
+    border: 1px solid #789664;
+    background: transparent;
+    color: #789664;
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.song-submit:hover {
+    background: #789664;
+    color: #fff;
+}
+
+/* TABLETS */
+@media (max-width: 768px) {
+    .song-paper {
+        max-width: 330px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+    .song-paper {
+        max-width: 320px;
+        padding-inline: 16px;
+        transform: rotate(-0.5deg);
+    }
+
+    .song-paper h2 {
+        font-size: 16px;
+    }
+
+    .song-paper > p {
+        font-size: 10px;
+    }
+
+    #song-form textarea {
+        min-height: 80px;
+    }
+}
+
+/* EXTRA SMALL PHONES */
+@media (max-width: 360px) {
+    .songded {
+        padding: 10px;
+    }
+
+    .song-paper {
+        max-width: 290px;
+        padding: 18px 14px;
+    }
+
+    .song-paper h2 {
+        font-size: 15px;
+    }
+}
+
+/* LANDSCAPE */
+@media (max-height: 500px) and (orientation: landscape) {
+    .songded {
+        align-items: flex-start;
+        padding: 12px;
+    }
+
+    .song-paper {
+        max-width: 300px;
+        padding: 16px 20px;
+    }
+
+    .song-paper > p {
+        margin-bottom: 8px;
+    }
+
+    #song-form textarea {
+        min-height: 60px;
+    }
+}

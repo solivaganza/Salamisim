@@ -1,0 +1,192 @@
+.stickygo {
+    display: none;
+
+    position: fixed;
+    inset: 0;
+
+    z-index: 90;
+
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden auto;
+
+    padding: clamp(15px, 4vw, 30px);
+}
+
+.stickygo.show {
+    display: flex;
+}
+
+/* NOTES CONTAINER */
+.notes-container {
+    position: relative;
+    width: 100%;
+    max-width: 350px; /* smaller than 450px */
+    margin: auto;
+    text-align: center;
+}
+
+.sticky-note {
+    width: 100%;
+    padding: 22px;
+    background: #fff3a8;
+    box-shadow: 5px 8px 15px rgba(0,0,0,.15);
+    transform: rotate(-1deg);
+    text-align: left;
+}
+
+/* STICKY NOTE TITLE */
+.sticky-note h2 {
+    font-family: 'Caveat', cursive;
+    text-align: center;
+    color: #55513c;
+    padding-bottom: 12px;
+    font-size: 24px;
+}
+
+/* STICKY FORM */
+#sticky-form {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+#sticky-form label {
+    font-family: 'Caveat', cursive;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+#sticky-form input,
+#sticky-form select,
+#sticky-form textarea {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 8px;
+    border: 1px solid #d9cd80;
+    background: rgba(255,255,255,.55);
+    font: inherit;
+    font-size: 12px;
+    outline: none;
+}
+
+#sticky-form textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+/* CLOSE BUTTON */
+#close-notes {
+    position: absolute;
+    top: 8px;
+    right: 10px;
+    border: none;
+    background: transparent;
+    font-size: 21px;
+    color: #526347;
+    cursor: pointer;
+    z-index: 999;
+}
+
+/* SUBMIT BUTTON */
+#sticky-form button {
+    margin-top: 7px;
+    padding: 8px;
+    border: 1px solid #789664;
+    color: #789664;
+    cursor: pointer;
+    font: inherit;
+    font-size: 12px;
+    transition: background 0.3s ease;
+}
+
+#sticky-form button:hover {
+    background: #789664;
+    color: white;
+}
+
+.notes-container > a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #526344;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+/* TABLETS */
+@media screen and (max-width: 768px) {
+    .notes-container {
+        max-width: 330px;
+    }
+
+    .sticky-note {
+        padding: 20px;
+    }
+}
+
+/* MOBILE */
+@media screen and (max-width: 480px) {
+    .stickygo {
+        padding: 15px;
+    }
+
+    .notes-container {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .sticky-note {
+        padding: 20px 16px;
+        transform: rotate(-0.5deg);
+    }
+
+    .sticky-note h2 {
+        font-size: 23px;
+        padding-bottom: 10px;
+    }
+}
+
+/* EXTRA SMALL PHONES */
+@media screen and (max-width: 360px) {
+    .stickygo {
+        padding: 10px;
+    }
+
+    .notes-container {
+        max-width: 290px;
+    }
+
+    .sticky-note {
+        padding: 18px 14px;
+    }
+
+    .sticky-note h2 {
+        font-size: 21px;
+    }
+}
+
+/* LANDSCAPE */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+    .stickygo {
+        align-items: flex-start;
+        padding: 12px;
+    }
+
+    .notes-container {
+        max-width: 300px;
+    }
+
+    .sticky-note {
+        padding: 16px 20px;
+    }
+
+    .sticky-note h2 {
+        padding-bottom: 8px;
+    }
+
+    #sticky-form textarea {
+        min-height: 65px;
+    }
+}

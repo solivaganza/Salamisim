@@ -1,0 +1,666 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SALAMISIM</title>
+    <link rel="icon" type="images/png" href="favicon.png" />
+    <meta name="keywords" content="HTML, CSS, JavaScript, Digital Scrapbook, Slambook, Memories, Friendship Archive, Personal Messages, Photographs," />
+    <meta name="description" content="SALAMISIM is a digital scrapbook where friends leave messages, photographs, stories, and little memories worth keeping." />
+    <meta name="author" content="Alexandra Zee C. Aligway" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="salamisim.css" />
+    <link rel="stylesheet" href="home.css" />
+    <link rel="stylesheet" href="slambook.css" />
+    <link rel="stylesheet" href="notes.css" />
+    <link rel="stylesheet" href="song.css" />
+    <link rel="stylesheet" href="camera.css" />
+    <link rel="stylesheet" href="music.css" />
+    <link rel="stylesheet" href="keypad.css" />
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <a href="index.html" class="logo" title="Home">Salamisim.</a>
+
+        <div class="site-label">
+            <span>AN ONLINE FRIENDSHIP ARCHIVE</span>
+            <span>EST. 2008 — REIMAGINED 2026</span>
+        </div>
+    </header>
+
+    <!-- things on the desk -->
+    
+    <main class="collage">
+
+        <!-- overlay when things hovered-->
+        <div class="dark-overlay"></div>
+
+        <!-- Background -->
+        <div class="background"></div>
+
+            <!-- 9 Images -->
+        <div class="table-scene">
+
+        <!-- TABLE -->
+            <img src="images/table.png" class="table" alt="" />
+
+            <img src="images/notebook.png"
+                class="notebook image" id="open-slambook" alt="slambook" title="SlamBook - write something down" />
+
+            <a href="guestbook.html" class="archive-link"><img src="images/ballpen.png"
+                class="ballpen image" alt="ballpen" title="Guestbook - see all entries" /> </a>
+
+            <img src="images/camera.png"
+                class="camera image" id="open-camera" alt="camera" title="Camera - take a picture" />
+
+            <img src="images/earphones.png"
+                class="earphones image" id="open-song" alt="earphones" title="Earphones - dedicate a song" />
+
+            <img src="images/notes.png"
+                class="notes image" id="open-notes" alt="sticky notes" title="Sticky Notes - a message?" />
+
+            <img src="images/keypad.png"
+                class="keypad image" id="open-keypad" alt="keypad" title="Keypad - look what you can find" />
+
+        </div>
+
+        <!-- SLAMBOOK -->
+        <section class="slambook">
+
+            <div class="paper">
+
+                <button type="button" id="close-slambook">x</button>
+
+                <div class="paper-header">
+                    <span>♡ THE SLAMBOOK ♡</span>
+                    <span id="category-number">01 / 05</span>
+                </div>
+
+                <!-- CATEGORY NAVIGATION -->
+                <div class="category-navigation">
+
+                    <button type="button" id="prev-category">
+                        &#10094;
+                    </button>
+
+                    <div class="category-heading">
+                        <h2 id="category-title">THE CLASSIC</h2>
+                        <p id="category-subtitle">Old-school</p>
+                    </div>
+
+                    <button type="button" id="next-category">
+                        &#10095;
+                    </button>
+
+                </div>
+
+                <!-- CATEGORY 1 -->
+                <form class="category-form active" data-category="THE CLASSIC">
+
+                    <label>Name:</label>
+                    <input type="text" name="Name" />
+
+                    <label>Nickname:</label>
+                    <input type="text" name="Nickname" />
+
+                    <label>Birthday:</label>
+                    <input type="text" name="Birthday" />
+
+                    <label>Zodiac sign:</label>
+                    <input type="text" name="Zodiac sign" />
+
+                    <label>Favorite color:</label>
+                    <input type="text" name="Favorite color" />
+
+                    <label>Favorite food:</label>
+                    <input type="text" name="Favorite food" />
+
+                    <label>Favorite song:</label>
+                    <input type="text" name="Favorite song" />
+
+                    <label>Favorite movie:</label>
+                    <input type="text" name="Favorite movie" />
+
+                    <label>Favorite subject:</label>
+                    <input type="text" name="Favorite subject" />
+
+                    <label>Favorite memory from school:</label>
+                    <textarea name="School memory"></textarea>
+
+                    <label>Pet peeve:</label>
+                    <input type="text" name="Pet peeve" />
+
+                    <label>Motto in life:</label>
+                    <textarea name="Motto"></textarea>
+
+                    <label>Signature:</label>
+                    <input type="text" name="Signature" />
+
+                    <button type="submit" class="submit-button">
+                        Submit Answer ♡
+                    </button>
+
+                </form>
+
+                <!-- CATEGORY 2 -->
+                <form class="category-form" data-category="CRUSH CORNER">
+
+
+                    <label>May crush ka ba ngayon?</label>
+                    <input type="text" name="Current crush" />
+
+                    <label>Initials ng crush mo?</label>
+                    <input type="text" name="Crush initials" />
+
+                    <label>What's your type?</label>
+                    <textarea name="Type"></textarea>
+
+                    <label>Do you believe in love at first sight?</label>
+                    <input type="text" name="Love at first sight" />
+
+                    <label>Would you confess first?</label>
+                    <input type="text" name="Confess first" />
+
+                    <label>What's your biggest romantic green flag?</label>
+                    <textarea name="Romantic green flag"></textarea>
+
+                    <label>What's your ideal first date?</label>
+                    <textarea name="Ideal first date"></textarea>
+
+                    <label>Have you ever liked someone secretly?</label>
+                    <input type="text" name="Secret crush" />
+
+                    <label>What's a song that reminds you of your crush?</label>
+                    <input type="text" name="Crush song" />
+
+                    <label>If your crush were reading this, what would you say?</label>
+                    <textarea name="Message to crush"></textarea>
+
+                    <button type="submit" class="submit-button">
+                        Submit Answer ♡
+                    </button>
+
+                </form>
+
+                <!-- CATEGORY 3 -->
+                <form class="category-form" data-category="PARA SA TAONG ITO">
+
+                    <label>This slambook entry is for:</label>
+                    <input type="text" name="Dedicated to" />
+
+                    <label>Relationship to me:</label>
+                    <input type="text" name="Relationship" />
+
+                    <label>First impression ko sa'yo:</label>
+                    <textarea name="First impression"></textarea>
+
+                    <label>What I like about you:</label>
+                    <textarea name="What I like"></textarea>
+
+                    <label>A memory I treasure with you:</label>
+                    <textarea name="Treasured memory"></textarea>
+
+                    <label>A song that reminds me of you:</label>
+                    <input type="text" name="Song dedication" />
+
+                    <label>If you were a color, you'd be:</label>
+                    <input type="text" name="Color" />
+
+                    <label>If you were a place, you'd be:</label>
+                    <input type="text" name="Place" />
+
+                    <label>One thing I wish I told you:</label>
+                    <textarea name="Something I wish I told you"></textarea>
+
+                    <label>Something I hope happens to you:</label>
+                    <textarea name="Hope for you"></textarea>
+
+                    <label>My message for you:</label>
+                    <textarea name="Message"></textarea>
+
+                    <button type="submit" class="submit-button">
+                        Submit Answer ♡
+                    </button>
+
+                </form>
+
+                <!-- CATEGORY 4 -->
+                <form class="category-form" data-category="LATE NIGHT THOUGHTS">
+
+                    <label>What's something you miss?</label>
+                    <textarea name="Something I miss"></textarea>
+
+                    <label>What keeps you awake at night?</label>
+                    <textarea name="Late night thoughts"></textarea>
+
+                    <label>What's a memory you wish you could revisit?</label>
+                    <textarea name="Memory to revisit"></textarea>
+
+                    <label>What are you currently learning about yourself?</label>
+                    <textarea name="Learning about myself"></textarea>
+
+                    <label>What's something you wish people understood about you?</label>
+                    <textarea name="What people should understand"></textarea>
+
+                    <label>What does happiness look like to you?</label>
+                    <textarea name="Happiness"></textarea>
+
+                    <label>What's one thing you're afraid to lose?</label>
+                    <textarea name="Afraid to lose"></textarea>
+
+                    <label>What would you tell your younger self?</label>
+                    <textarea name="Younger self"></textarea>
+
+                    <label>What do you hope your future looks like?</label>
+                    <textarea name="Future"></textarea>
+
+                    <button type="submit" class="submit-button">
+                        Submit Answer ♡
+                    </button>
+
+                </form>
+
+                <!-- CATEGORY 5 -->
+                <form class="category-form" data-category="KALOKOHAN">
+
+                    <label>Rate yourself as a friend, 1–10:</label>
+                    <input type="text" name="Friend rating" />
+
+                    <label>Most embarrassing moment:</label>
+                    <textarea name="Embarrassing moment"></textarea>
+
+                    <label>Biggest ick:</label>
+                    <textarea name="Biggest ick"></textarea>
+
+                    <label>Biggest green flag:</label>
+                    <textarea name="Biggest green flag"></textarea>
+
+                    <label>Most likely to:</label>
+                    <textarea name="Most likely to"></textarea>
+
+                    <label>If you were a teleserye character:</label>
+                    <input type="text" name="Teleserye character" />
+
+                    <label>If we were in a love team, our ship name:</label>
+                    <input type="text" name="Ship name" />
+
+                    <label>Describe yourself in three words:</label>
+                    <input type="text" name="Three words" />
+
+                    <label>What's your most useless talent?</label>
+                    <textarea name="Useless talent"></textarea>
+
+                    <label>Confess something random:</label>
+                    <textarea name="Random confession"></textarea>
+
+                    <button type="submit" class="submit-button">
+                        Submit Answer ♡
+                    </button>
+
+                </form>
+
+                <!-- PAPER FOOTER -->
+                <div class="paper-footer">
+                    <span>Made with nostalgia ♡</span>
+                    <span id="page-indicator">PAGE 01</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!--STICKY NOTES - Messages -->
+        <div class="stickygo" id="stickygo">
+
+            <div class="notes-container">
+
+                <button type="button" id="close-notes">x</button>
+
+                <div class="sticky-note"> <h2>Leave a little something</h2>
+
+                    <form id="sticky-form">
+
+                        <label for="note-name">Your name / nickname</label>
+                        <input type="text" id="note-name" name="name"
+                            placeholder="Who are you?" required="required" />
+
+                        <label for="note-email">Email address (optional)</label>
+                        <input type="email" id="note-email" name="email"
+                            placeholder="you@example.com" autocomplete="email" />
+
+                        <label for="note-type">What are you leaving?</label>
+                        <select id="note-type" name="type" required="required">
+                            <option value="">Choose one...</option>
+                            <option value="Personal Message">Personal Message</option>
+                            <option value="Quote">Quote</option>
+                            <option value="Feedback">Feedback</option>
+                        </select>
+
+                        <label for="note-message">Your message</label>
+                        <textarea id="note-message" name="message"
+                                placeholder="Write something here..." required="required"></textarea>
+
+                        <button type="submit">Pin my note ♡</button>
+
+                    </form>
+                </div>
+            </div>  
+        </div>
+
+        <!-- EARPHONES - Song dedication-->
+        <div class="songded" id="songded">
+
+            <div class="song-paper">
+                <button type="button" id="close-song">x</button>
+
+                <h2> SONG DEDICATION</h2>
+                <p>A song for someone, somewhere.</p>
+
+                <form id="song-form">
+
+                    <label>You name / nickname</label>
+                    <input type="text" name="name" required="required" />
+
+                    
+                    <label>Dedicated to</label>
+                    <input type="text" name="recipient" required="required" />
+
+                    <label>Song Title</label>
+                    <input type="text" name="song" required="required" />
+
+                    <label>Artist</label>
+                    <input type="text" name="artist" required="required" />
+
+                    <label>Why this song?</label>
+                    <textarea name="message" 
+                    placeholder="A little explanation, perhaps..."
+                    required="required"></textarea>
+                    <button type="submit" class="song-submit">Submit Dedication ♡</button>
+
+                </form>
+            </div>
+        </div>
+
+        <!-- CAMERA -->
+        <div class="camera-pic" id="camera-pic">
+            <div class="camera-paper">
+                <button type="button" id="close-camera">x</button>
+
+                <h2>♡ TAKE A PICTURE ♡</h2>
+                <div class="camera-frame">
+
+                    <div class="camera-view">
+                        <img src="images/front camera.png" id="camera-placeholder" alt="camera-placeholder" />
+
+                            <video id="camera-video" autoplay="autoplay" playsinline="playsinline"></video>
+                        
+                            <canvas id="camera-canvas"></canvas> <!-- photo -->
+                    </div>
+
+                    <div class ="camera-buttons">
+                        <button type="button" id="start-camera">Open Camera</button>
+
+                        <button type="button" id="take-photo">Take Photo ♡</button>
+
+                        <button type="button" id="try-again">Try Again</button>
+
+                        <button type="button" id="save-photo">Save Photo</button>
+                    </div>
+                </div>
+
+                <p id="camera-status">Allow camera access to begin.</p>
+            </div>
+        </div>
+
+        <!-- KEYPAD -->
+        <section class="keypad-archive" id="keypad-archive">
+
+            <div class="keypad-container">
+
+                <!-- CLOSE BUTTON -->
+                <button type="button" id="close-keypad" class="close-keypad">×</button>
+
+                <img src="images/keypad-placeholder.png"
+                    class="keypad-placeholder"
+                    alt="Keypad phone" />
+
+                <!-- PHONE SCREEN -->
+                <div class="keypad-screen">
+
+                    <h3>♡ GALLERY ♡</h3>
+
+                    <div class="memory-accordion">
+
+                        <!-- DECEMBER 2008 -->
+                        <details class="memory-date">
+
+                            <summary>December 2008</summary>
+
+                            <div class="memory-content">
+
+                                <div class="memory-grid">
+
+                                    <img src="images/keypad/december/photo1.jpg"
+                                        alt="December memory 1" />
+
+                                    <img src="images/keypad/december/photo2.jpg"
+                                        alt="December memory 2" />
+
+                                    <img src="images/keypad/december/photo3.jpg"
+                                        alt="December memory 3" />
+
+                                    <img src="images/keypad/december/photo4.jpg"
+                                        alt="December memory 4" />
+
+                                </div>
+
+                                <video controls="controls" playsinline="playsinline">
+                                    <source src="images/keypad/december/video1.mp4"
+                                            type="video/mp4" />
+                                    Your browser does not support video.
+                                </video>
+
+                            </div>
+                        </details>
+
+
+                        <!-- AUGUST 2008 -->
+                        <details class="memory-date">
+
+                            <summary>August 2008</summary>
+
+                            <div class="memory-content">
+
+                                <div class="memory-grid">
+
+                                    <img src="images/keypad/august/photo1.jpg"
+                                        alt="August memory 1" />
+
+                                    <img src="images/keypad/august/photo2.jpg"
+                                        alt="August memory 2" />
+
+                                    <img src="images/keypad/august/photo3.jpg"
+                                        alt="August memory 3" />
+
+                                </div>
+
+                                <video controls="controls" playsinline="playsinline">
+                                    <source src="images/keypad/august/video2.mp4"
+                                            type="video/mp4" />
+                                    Your browser does not support video.
+                                </video>
+                            </div>
+                        </details>
+
+
+                        <!-- MARCH 2008 -->
+                        <details class="memory-date">
+
+                            <summary>March 2008</summary>
+
+                            <div class="memory-content">
+
+                                <div class="memory-grid">
+
+                                    <img src="images/keypad/march/photo1.jpg"
+                                        alt="March memory 1" />
+
+                                    <img src="images/keypad/march/photo2.jpg"
+                                        alt="March memory 2" />
+
+                                    <img src="images/keypad/march/photo3.jpg"
+                                        alt="March memory 3" />
+
+                                </div>
+
+                                <video controls="controls" playsinline="playsinline">
+                                    <source src="images/keypad/march/video3.mp4"
+                                            type="video/mp4" />
+                                    Your browser does not support video.
+                                </video>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- SLIDESHOW GALLERY sa keypad-->
+    
+<!-- SLIDESHOW GALLERY -->
+<div class="memory-gallery" id="memory-gallery">
+
+    <!-- CLOSE BUTTON -->
+    <button type="button" class="gallery-close" id="gallery-close">
+        ×
+    </button>
+
+    <div class="gallery-container">
+
+        <!-- MAIN SLIDESHOW -->
+        <div class="gallery-main">
+
+            <!-- PREVIOUS -->
+            <button type="button"
+                class="gallery-arrow gallery-prev"
+                id="gallery-prev">
+                &#10094;
+            </button>
+
+            <!-- PHOTO / VIDEO -->
+            <div class="gallery-display">
+
+                <img src="" id="gallery-image" alt="Memory" />
+
+                <video id="gallery-video" controls="controls" playsinline="playsinline"></video>
+
+                <span id="gallery-counter">1 / 1</span>
+
+            </div>
+
+            <!-- NEXT -->
+            <button type="button"
+                class="gallery-arrow gallery-next"
+                id="gallery-next">
+                &#10095;
+            </button>
+
+        </div>
+
+        <!-- THUMBNAILS -->
+        <div class="gallery-thumbnails" id="gallery-thumbnails">
+        </div>
+
+    </div>
+
+</div>
+
+    <!-- MUSIC PLAYER -->
+    <div class="music-player">
+
+        <!-- DROP-UP PLAYLIST -->
+        <div class="music-dropdown" id="music-dropdown">
+
+            <div class="music-header">
+                <span>NOW PLAYING</span>
+                <span class="music-status" id="music-status">♪</span>
+            </div>
+
+            <div class="current-song" id="current-song">
+                No song selected
+            </div>
+            
+            <!-- song selection-->
+            <div class="playlist">
+
+                <button class="song-option active"
+                    data-song="music.mp3"
+                    data-title="Hanggang Kailan">
+                    <span>01.</span>
+                    <span>Hanggang Kailan - Orange and Lemons</span>
+                </button>
+
+                <button class="song-option"
+                    data-song="music2.mp3"
+                    data-title="Your Universe">
+                    <span>02.</span>
+                    <span>Your Universe - Rico Blanco</span>
+                </button>
+
+                <button class="song-option"
+                    data-song="music3.mp3"
+                    data-title="Narda">
+                    <span>03.</span>
+                    <span>Narda - Kamikazee</span>
+                </button>
+
+            </div>
+
+            <div class="music-controls">
+
+                <button id="play-toggle" type="button">
+                    <span id="play-icon">Ⅱ</span>
+                    <span id="play-text">Pause Music</span>
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- MUSIC BUTTON -->
+        <button id="music-button"
+            type="button"
+            aria-label="Open music player"
+            aria-expanded="false">🎵</button>
+
+        <!-- AUDIO -->
+        <audio id="bg-music" loop="loop" preload="auto">
+            <source src="music.mp3" type="audio/mpeg" />
+        </audio>
+
+    </div>
+
+    <footer class="site-footer">
+        <span>MADE OF MEMORIES &amp; LITTLE THINGS</span>
+    </footer>
+
+    <!-- scripts -->
+    <script src="slambook.js"></script>
+    <script src="notes.js"></script>
+    <script src="song.js"></script>
+    <script src="camera.js"></script>
+    <script src="music.js"></script>
+    <script src="keypad.js"></script>
+
+</body>
+</html>

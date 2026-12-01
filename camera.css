@@ -1,0 +1,301 @@
+.camera-pic {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: clamp(12px, 3vw, 25px);
+
+    overflow: hidden auto;
+}
+
+.camera-pic.show {
+    display: flex;
+}
+
+.camera-paper {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+
+    padding: clamp(15px, 3vw, 25px);
+    margin: auto;
+
+    color: #3e4937;
+    text-align: center;
+    font-size: clamp(14px, 2vw, 18px);
+}
+
+.camera-paper h2 {
+    color: #fbffcb;
+    font-size: clamp(17px, 3vw, 25px);
+}
+
+.camera-paper > p {
+    font-size: clamp(10px, 1.5vw, 12px);
+    color: #fbffcb;
+}
+
+#close-camera {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+
+    border: none;
+    background: transparent;
+
+    font-size: clamp(20px, 3vw, 25px);
+    color: #fbffcb;
+
+    cursor: pointer;
+    z-index: 6;
+}
+
+/* CAMERA FRAME*/
+.camera-frame {
+    position: relative;
+    width: 100%;
+    max-width: 580px;
+    margin: 0 auto;
+}
+
+.camera-view {
+    position: relative;
+    width: 100%;
+}
+
+/*CAMERA PLACEHOLDER*/
+#camera-placeholder {
+    display: block;
+    position: relative;
+
+    width: 100%;
+    height: auto;
+    max-height: none;
+
+    object-fit: contain;
+
+    padding: 5px;
+    margin: 0 auto;
+
+    filter: drop-shadow(
+        8px 10px 14px rgba(0, 0, 0, 0.8)
+    );
+
+    z-index: 3;
+}
+
+/*LIVE CAMERA VIDEO */
+#camera-video {
+    display: block;
+    position: absolute;
+
+    top: 8.7%;
+    left: 8%;
+
+    width: 46%;
+    height: 48%;
+
+    aspect-ratio: 4 / 3;
+
+    background: #000;
+    object-fit: contain;
+
+    z-index: 2;
+}
+
+/* Camera off state */
+#camera-video.camera-off {
+    background: #000;
+}
+
+/* CAPTURED PHOTO */
+#camera-canvas {
+    display: none;
+    position: absolute;
+
+    /* Match the live camera position */
+    top: 7.7%;
+    left: 8%;
+
+    width: 46%;
+    height: 48%;
+
+    aspect-ratio: 4 / 3;
+
+    background: white;
+    object-fit: contain;
+
+    padding: 0;
+    box-sizing: border-box;
+
+    filter: drop-shadow(
+        8px 10px 20px rgba(0, 0, 0, 0.8)
+    );
+
+    z-index: 3;
+}
+
+/* CAMERA BUTTONS*/
+#try-again {
+    display: none;
+}
+
+.camera-buttons {
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: clamp(5px, 1vw, 8px);
+
+    width: 100%;
+    margin-top: 15px;
+
+    position: relative;
+    z-index: 5;
+}
+
+.camera-buttons button {
+    padding: clamp(8px, 1.5vw, 10px)
+             clamp(10px, 2vw, 15px);
+
+    border: none;
+    background: white;
+    color: #697b58;
+
+    font: inherit;
+    font-size: clamp(10px, 1.5vw, 12px);
+
+    cursor: pointer;
+
+    min-width: clamp(90px, 12vw, 100px);
+    min-height: 35px;
+
+    flex-shrink: 0;
+
+    transition: background 0.3s ease;
+}
+
+.camera-buttons button:hover {
+    background: #526344;
+    color: white;
+}
+
+/*CAMERA STATUS*/
+#camera-status {
+    font-size: clamp(10px, 1.5vw, 11px);
+    margin-top: 12px;
+    color: #fbffcb;
+}
+
+/*RESPONSIVE*/
+@media screen and (max-width: 768px) {
+
+    .camera-paper {
+        max-width: 600px;
+    }
+
+    .camera-frame {
+        max-width: 550px;
+    }
+
+    .camera-buttons button {
+        min-width: 90px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .camera-pic {
+        padding: 12px;
+    }
+
+    .camera-paper {
+        padding: 15px 10px;
+    }
+
+    .camera-paper h2 {
+        font-size: 17px;
+    }
+
+    .camera-paper > p {
+        font-size: 10px;
+    }
+
+    .camera-frame {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    #camera-placeholder {
+        width: 100%;
+        height: auto;
+        max-height: none;
+    }
+
+    .camera-buttons {
+        gap: 6px;
+        margin-top: 10px;
+    }
+
+    .camera-buttons button {
+        min-width: 0;
+        flex: 1 1 40%;
+        max-width: 150px;
+
+        min-height: 35px;
+        padding: 8px 5px;
+        font-size: 10px;
+    }
+
+    #camera-status {
+        font-size: 10px;
+    }
+
+    #close-camera {
+        top: 5px;
+        right: 8px;
+    }
+}
+
+@media screen and (max-width: 360px) {
+
+    .camera-paper {
+        padding: 12px 8px;
+    }
+
+    .camera-paper h2 {
+        font-size: 15px;
+    }
+
+    .camera-buttons button {
+        font-size: 9px;
+        padding: 7px 4px;
+    }
+}
+
+@media screen and (max-height: 500px)
+and (orientation: landscape) {
+
+    .camera-pic {
+        align-items: flex-start;
+        padding: 12px;
+    }
+
+    .camera-paper {
+        max-width: 550px;
+    }
+
+    .camera-buttons {
+        margin-top: 8px;
+    }
+
+    .camera-buttons button {
+        min-height: 30px;
+    }
+}

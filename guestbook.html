@@ -1,0 +1,163 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1.dtd"> 
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SALAMISIM</title>
+    <link rel="icon" type="images/png" href="favicon.png" />
+    <meta name="keywords" content="HTML, CSS, JavaScript, Digital Scrapbook, Slambook, Memories, Friendship Archive, Personal Messages, Photographs," />
+    <meta name="description" content="SALAMISIM is a digital scrapbook where friends leave messages, photographs, stories, and little memories worth keeping." />
+    <meta name="author" content="Alexandra Zee C. Aligway" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;family=Great+Vibes&amp;display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@100..800&amp;display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="guestbook.css" />
+    <link rel="stylesheet" href="music.css" />
+</head>
+
+<body>
+
+    <header class="archive-header">
+        <a href="index.html" class="logo">Salamisim.</a>
+
+        <p>THE MEMORY ARCHIVE</p>
+
+        <a href="salamisim.html" class="back-button">← Back to the table</a>
+    </header>
+
+    <main class="archive-container">
+
+        <section class="archive-heading">
+            <p class="eyebrow">A COLLECTION OF LITTLE THINGS</p>
+            <h1>Our Memories</h1>
+            <p>Everything you've left behind, gathered in one place.</p>
+        </section>
+
+        <!-- TABS -->
+        <nav class="archive-tabs">
+
+            <button class="tab-button active" data-tab="slambook">
+                ♡ Slambook
+            </button>
+
+            <button class="tab-button" data-tab="messages">
+                ♡ Messages
+            </button>
+
+            <button class="tab-button" data-tab="songs">
+                ♡ Dedications
+            </button>
+
+            <button class="tab-button" data-tab="photos">
+                ♡ Photographs
+            </button>
+        </nav>
+
+        <!-- CONTENT -->
+        <section class="archive-content">
+
+            <!-- SLAMBOOK -->
+            <div class="tab-content active" id="slambook">
+                <h2>Slambook Entries</h2>
+                <div id="slambook-list" class="memory-list"></div>
+            </div>
+
+            <!-- MESSAGES -->
+            <div class="tab-content" id="messages">
+                <h2>Messages</h2>
+                <div id="messages-list" class="memory-list"></div>
+            </div>
+
+            <!-- SONGS -->
+            <div class="tab-content" id="songs">
+                <h2>Song Dedications</h2>
+                <div id="songs-list" class="memory-list"></div>
+            </div>
+
+            <!-- PHOTOS -->
+            <div class="tab-content" id="photos">
+                <h2>Photographs</h2>
+                <div id="photos-list" class="photo-grid"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- MUSIC PLAYER -->
+    <div class="music-player">
+
+        <div class="music-dropdown" id="music-dropdown">
+
+            <div class="music-header">
+                <span>NOW PLAYING</span>
+                <span class="music-status" id="music-status">♪</span>
+            </div>
+
+            <div class="current-song" id="current-song">
+                No song selected
+            </div>
+            
+            <!-- song selection-->
+            <div class="playlist">
+
+                <button class="song-option active"
+                    data-song="/music/music.mp3"
+                    data-title="Hanggang Kailan">
+                    <span>01.</span>
+                    <span>Hanggang Kailan - Orange and Lemons</span>
+                </button>
+
+                <button class="song-option"
+                    data-song="/music/music2.mp3"
+                    data-title="Your Universe">
+                    <span>02.</span>
+                    <span>Your Universe - Rico Blanco</span>
+                </button>
+
+                <button class="song-option"
+                    data-song="/music/music3.mp3"
+                    data-title="Narda">
+                    <span>03.</span>
+                    <span>Narda - Kamikazee</span>
+                </button>
+
+            </div>
+
+            <div class="music-controls">
+                <button id="play-toggle" type="button">
+                    <span id="play-icon">Ⅱ</span>
+                    <span id="play-text">Pause Music</span>
+                </button>
+            </div>
+
+        </div>
+
+        <!-- MUSIC BUTTON -->
+        <button id="music-button"
+            type="button"
+            aria-label="Open music player"
+            aria-expanded="false">
+            🎵
+        </button>
+
+        <!--AUDIO-->
+        <audio id="bg-music" loop="loop" preload="auto">
+            <source src="/music/music.mp3" type="audio/mpeg" />
+        </audio>
+
+    </div>
+
+    <footer>
+        MADE OF MEMORIES &amp; LITTLE THINGS ♡
+    </footer>
+
+    <!--scripts-->
+    <script src="guestbook.js"></script>
+    <script src="music.js"></script>
+
+</body>
+</html>

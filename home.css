@@ -1,0 +1,44 @@
+.notebook:hover, .camera:hover, .earphones:hover {
+    transform: translateY(-15px)
+    rotate(-5deg);
+
+    filter: drop-shadow(8px 10px 20px
+    rgba(0, 0, 0, 0.5))
+}
+
+.ballpen:hover, .notes:hover {
+    transform: translateY(-15px)
+    rotate(5deg);
+
+    filter: drop-shadow(8px 10px 20px
+    rgba(0, 0, 0, 0.5))
+}
+
+.dark-overlay {
+    position: fixed;
+    inset: 0;
+
+    background-color: rgba(59, 175, 14, 0);
+    transition: background 0.4s ease, backdrop-filter 0.4s ease;
+
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+
+    z-index: 2;
+}
+
+body:has(.notebook:hover, .ballpen:hover, 
+.camera:hover, .notes:hover, .earphones:hover, .keypad:hover) .dark-overlay {
+    background-color: rgba(40, 121, 9, 0.2);
+}
+
+body.slam-open .dark-overlay,
+body.notes-open .dark-overlay,
+body.song-open .dark-overlay,
+body.camera-open .dark-overlay {
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    background-color: rgba(59, 175, 14, 0);
+
+    z-index: 50;
+}

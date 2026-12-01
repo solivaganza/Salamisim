@@ -1,0 +1,121 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SALAMISIM</title>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="images/png" href="favicon.png" />
+    <meta name="keywords" content="HTML, CSS, JavaScript, Digital Scrapbook, Slambook, Memories, Friendship Archive, Personal Messages, Photographs," />
+    <meta name="description" content="SALAMISIM is a digital scrapbook where friends leave messages, photographs, stories, and little memories worth keeping." />
+    <meta name="author" content="Alexandra Zee C. Aligway" />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet" />
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+
+        <div class="site-label">
+            <span>AN ONLINE FRIENDSHIP ARCHIVE</span>
+            <span>EST. 2008 — REIMAGINED 2026</span>
+        </div>
+    </header>
+    
+    <main class="collage">
+        <div class="background"></div>
+
+        <div class="hero-left">
+            <h1>
+                Salamisim
+            </h1>
+
+            <p class="hero-description">
+                A digital scrapbook inspired by the nostalgia of handwritten slambooks,
+                forgotten photographs, and memories we wish we could keep a little longer.
+                It invites people to leave behind pieces of themselves through personal messages,
+                stories, photographs, and little confessions. Like a film paused between frames,
+                every entry becomes a fleeting moment preserved in time, a small reminder that even
+                the briefest encounters can leave something worth remembering.
+            </p>
+
+            <button type="button" class="open-button" id="explore-button">
+                Explore </button>
+        </div>
+
+        <div class="table-scene">
+            <img src="images/table.png" class="table" alt="" />
+
+            <!-- Table objects -->
+            <img src="images/notebook.png" class="notebook" id="open-slambook" alt="slambook" title="SlamBook" />
+            <img src="images/ballpen.png" class="ballpen" alt="ballpen" title="Ballpen" />
+            <img src="images/camera.png" class="camera" alt="camera" title="Camera" />
+            <img src="images/earphones.png" class="earphones" alt="earphones" title="Earphones" />
+            <img src="images/notes.png" class="notes" alt="Sticky Notes" title="Sticky Notes" />
+            <img src="images/keypad.png" class="keypad" alt="keypad phone" title="Keypad" />
+
+        </div>
+
+    </main>
+
+    <!-- LOGIN FORM OVERLAY -->
+    <div class="login-overlay" id="login-overlay">
+
+        <div class="login-card">
+
+            <button type="button" class="login-close" id="login-close">
+                ×
+            </button>
+
+            <h1>Welcome back</h1>
+
+            <p class="login-description">
+                Before you enter, tell us who you are.
+                Your little corner of memories is waiting.
+            </p>
+
+            <form id="login-form">
+
+                <label for="username">Username</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter your username"
+                    required="required"
+                />
+
+                <label for="password">Password</label>
+                <div class="password-wrapper">
+                    <input type="password" id="password" placeholder="Enter your password" required="required" />
+
+                    <button type="button" id="toggle-password" class="password-toggle">
+                        👁️
+                    </button>
+                </div>
+
+            <button type="submit" class="login-button">
+                Enter the Archive ♡
+            </button>
+
+            <p id="login-message"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <footer class="site-footer">
+        <span>MADE OF MEMORIES & LITTLE THINGS</span>
+    </footer>
+
+    <script src="login.js"></script>
+    
+</body>
+</html>

@@ -1,4 +1,3 @@
-
 # SALAMISIM
 
 **An Online Friendship Archive**

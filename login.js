@@ -9,6 +9,8 @@ function closeLogin() {
     loginOverlay.style.display = "none";
 }
 
+
+/* Check if the user is already logged in on page load */
 exploreButton.addEventListener("click", () => {
     if (sessionStorage.getItem("loggedIn") === "true") {
         window.location.href = "salamisim.html";
@@ -25,22 +27,18 @@ loginOverlay.addEventListener("click", (event) => {
     }
 });
 
+/* Handle the login form submission */
 loginForm.addEventListener("submit", (event) => {
     event.preventDefault();
 
     const username = document.getElementById("username").value.trim();
     const password = passwordInput.value.trim();
 
-    if (username === "" || password === "") {
-        document.getElementById("login-message").textContent =
-            "Please fill in both fields.";
-        return;
-    }
-
     sessionStorage.setItem("loggedIn", "true");
     window.location.href = "salamisim.html";
 });
 
+/* Toggle password visibility */
 togglePassword.addEventListener("click", () => {
     if (passwordInput.type === "password") {
         passwordInput.type = "text";

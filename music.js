@@ -79,7 +79,7 @@ async function playMusic() {
 
 }
 
-/* RESTORE PREVIOUS MUSIC */
+/* RESTORE MUSIC STATE */
 function restoreMusic() {
     const savedState = sessionStorage.getItem(MUSIC_KEY);
     if (!savedState) {
@@ -98,6 +98,7 @@ function restoreMusic() {
         return;
     }
 
+    /* Parse the saved state and restore the music settings */
     let state;
     try {
         state = JSON.parse(savedState);

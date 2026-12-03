@@ -20,6 +20,7 @@ function setStatus(message) {
     cameraStatus.textContent = message;
 }
 
+/* Reset the camera view */
 function resetCameraView() {
     capturedPhoto = null;
     canvas.style.display = "none";
@@ -29,6 +30,7 @@ function resetCameraView() {
     tryAgainButton.style.display = "none";
 }
 
+/* Stop the camera stream and reset the view */
 function stopCamera() {
     if (cameraStream) {
         cameraStream.getTracks().forEach(track => track.stop());
@@ -41,6 +43,7 @@ function stopCamera() {
     resetCameraView();
 }
 
+/* Close the camera overlay and stop the camera */
 function closeCameraOverlay() {
     cameraPic.classList.remove("show");
     document.body.classList.remove("camera-open");
@@ -48,11 +51,13 @@ function closeCameraOverlay() {
     setStatus("Allow camera access to begin.");
 }
 
+/* Open the camera overlay when the open button is clicked */
 openCamera.addEventListener("click", () => {
     cameraPic.classList.add("show");
     document.body.classList.add("camera-open");
 });
 
+/* Start the camera stream */
 startButton.addEventListener("click", async () => {
     if (!navigator.mediaDevices?.getUserMedia) {
         setStatus("Camera access is not supported in this browser.");
@@ -78,6 +83,7 @@ startButton.addEventListener("click", async () => {
     }
 });
 
+/* Capture a photo from the video stream */
 takeButton.addEventListener("click", () => {
     if (!cameraStream || video.videoWidth === 0) {
         setStatus("Please open the camera first!");
@@ -104,11 +110,13 @@ takeButton.addEventListener("click", () => {
     setStatus("Your photo is ready! ♡");
 });
 
+/* Allow the user to retake the photo */
 tryAgainButton.addEventListener("click", () => {
     resetCameraView();
     setStatus("Take another photo!");
 });
 
+/* Save the captured photo to localStorage and trigger a download */
 saveButton.addEventListener("click", () => {
     if (!capturedPhoto) {
         setStatus("Take a photo first!");
@@ -130,6 +138,7 @@ saveButton.addEventListener("click", () => {
         date: new Date().toLocaleDateString()
     });
 
+    /* Save the updated photos array to localStorage */
     localStorage.setItem("cameraEntries", JSON.stringify(photos));
 
     const downloadLink = document.createElement("a");
@@ -143,6 +152,7 @@ saveButton.addEventListener("click", () => {
     setStatus("Photo saved! ♡");
 });
 
+/* Close the camera overlay when the close button is clicked */
 closeCamera.addEventListener("click", closeCameraOverlay);
 
 cameraPic.addEventListener("click", event => {

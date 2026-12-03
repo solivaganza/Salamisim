@@ -1,15 +1,35 @@
 const slambook = document.querySelector(".slambook");
 const openButton = document.getElementById("open-slambook");
 const closeButton = document.getElementById("close-slambook");
+const darkOverlay = document.querySelector(".dark-overlay");
 
-openButton.addEventListener("click", () => {
+function openSlambook() {
     slambook.classList.add("show");
-
     document.body.classList.add("slam-open");
+}
+
+function closeSlambook() {
+    slambook.classList.remove("show");
+    document.body.classList.remove("slam-open");
+}
+
+openButton.addEventListener("click", openSlambook);
+closeButton.addEventListener("click", closeSlambook);
+
+slambook.addEventListener("click", event => {
+    if (event.target === slambook) {
+        closeSlambook();
+    }
 });
 
-closeButton.addEventListener("click", () => { slambook.classList.remove("show");
-    document.body.classList.remove("slam-open");
+if (darkOverlay) {
+    darkOverlay.addEventListener("click", closeSlambook);
+}
+
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && slambook.classList.contains("show")) {
+        closeSlambook();
+    }
 });
 
 /*nagivate forms */
@@ -174,6 +194,7 @@ forms.forEach(form => {
 
         // Clear form
         form.reset();
+        closeSlambook();
         alert(`Your ${category} entry has been saved! ♡`);
     });
 });

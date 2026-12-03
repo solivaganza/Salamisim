@@ -6,9 +6,10 @@
     rgba(0, 0, 0, 0.5))
 }
 
-.ballpen:hover, .notes:hover {
+.ballpen:hover, .notes:hover, .keypad:hover {
     transform: translateY(-15px)
     rotate(5deg);
+    z-index: 100;
 
     filter: drop-shadow(8px 10px 20px
     rgba(0, 0, 0, 0.5))
@@ -22,23 +23,39 @@
     transition: background 0.4s ease, backdrop-filter 0.4s ease;
 
     backdrop-filter: blur(0px);
-    -webkit-backdrop-filter: blur(0px);
-
-    z-index: 2;
 }
 
-body:has(.notebook:hover, .ballpen:hover, 
-.camera:hover, .notes:hover, .earphones:hover, .keypad:hover) .dark-overlay {
-    background-color: rgba(40, 121, 9, 0.2);
+body:has(.notebook:hover) .dark-overlay {
+    background-color: rgba(255, 235, 59, 0.35);
+}
+
+body:has(.notes:hover) .dark-overlay {
+    background-color: rgba(255, 105, 180, 0.35);
+}
+
+body:has(.camera:hover) .dark-overlay {
+    background-color: rgba(128, 128, 128, 0.35);
+}
+
+body:has(.ballpen:hover) .dark-overlay {
+    background-color: rgba(0, 0, 0, 0.55);
+}
+
+body:has(.earphones:hover) .dark-overlay {
+    background-color: rgba(255, 255, 255, 0.233);
+}
+
+body:has(.keypad:hover) .dark-overlay {
+    background-color: rgba(60, 130, 246, 0.35);
 }
 
 body.slam-open .dark-overlay,
 body.notes-open .dark-overlay,
 body.song-open .dark-overlay,
-body.camera-open .dark-overlay {
+body.camera-open .dark-overlay, 
+body.keypad-open .dark-overlay {
     backdrop-filter: blur(6px);
-    -webkit-backdrop-filter: blur(6px);
     background-color: rgba(59, 175, 14, 0);
 
-    z-index: 50;
+    z-index: 51;
 }

@@ -8,9 +8,12 @@ openNotes.addEventListener("click", () => {
     document.body.classList.add("notes-open");
 });
 
-closeNotes.addEventListener("click", () => { stickyGo.classList.remove("show");
+function closeNotesclose() {
+    stickyGo.classList.remove("show");
     document.body.classList.remove("notes-open");
-});
+}
+
+closeNotes.addEventListener("click", closeNotesclose);
 
 stickyGo.addEventListener("click", event => {
     if (event.target === stickyGo) {
@@ -58,6 +61,7 @@ stickyForm.addEventListener("submit", event => {
     try {
         localStorage.setItem("stickyNotes", JSON.stringify(savedNotes));
         stickyForm.reset();
+        closeNotesclose();
         alert("Your sticky note has been pinned! ♡");
     } catch (error) {
         alert("Unable to save your sticky note.");

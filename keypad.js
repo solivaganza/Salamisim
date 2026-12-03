@@ -113,6 +113,8 @@ allVideos.forEach((video) => {
 
         keypadArchive.style.display = "flex";
 
+        document.body.classList.add("keypad-open");
+
     });
 
     // CLOSE KEYPAD
@@ -120,6 +122,10 @@ allVideos.forEach((video) => {
 
         resetKeypad();
         keypadArchive.style.display = "none";
+
+        document.body.classList.remove("keypad-open");
+
+
 
     });
 
@@ -130,6 +136,7 @@ allVideos.forEach((video) => {
 
             resetKeypad();
             keypadArchive.style.display = "none";
+            document.body.classList.remove("keypad-open");
         }
 
     });

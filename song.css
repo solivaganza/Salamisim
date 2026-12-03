@@ -50,21 +50,16 @@
 /* CLOSE BUTTON */
 #close-song {
     position: absolute;
-    top: 7px;
+    top: 5px;
     right: 10px;
-    z-index: 1000;
-
-    display: flex;
-    width: 25px;
-    height: 25px;
-
-    align-items: center;
-    justify-content: center;
     border: none;
     background: transparent;
+
+    font-size: clamp(20px, 3vw, 25px);
     color: #526347;
-    font-size: 21px;
+
     cursor: pointer;
+    z-index: 1000;
 }
 
 /* SONG FORM */

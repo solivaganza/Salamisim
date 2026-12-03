@@ -53,9 +53,10 @@ body::before {
 .site-label {
     font-size: 9px;
     letter-spacing: 1.5px;
+    color: #e9e2d6;
 }
 
-/* LOGIN OVERLAY */
+/* ==== LOGIN OVERLAY ==== */
 .login-overlay {
     display: none;
     position: fixed;
@@ -160,12 +161,6 @@ body::before {
 .login-button:hover {
     background: #34432d;
     transform: translateY(-2px);
-}
-
-#login-message {
-    color: #a34d43;
-    font-size: 12px;
-    text-align: center;
 }
 
 /* PASSWORD VISIBILITY BUTTON */
@@ -343,12 +338,8 @@ body::before {
 
     width: 115%;
     height: auto;
-
-    left: 50%;
     bottom: 0;
-
-    transform: translateX(-30%);
-
+    right: -30%;
     z-index: 1;
 }
 
@@ -411,104 +402,6 @@ body::before {
     z-index: 5;
 
     cursor: pointer;
-}
-
-/* HOVER */
-.table-scene img:not(.table) {
-    transition: transform 0.3s ease;
-}
-
-.table-scene img:not(.table):hover {
-    transform: scale(1.08) rotate(-2deg);
-    z-index: 20;
-}
-
-/* MUSIC PLAYER */
-.music-player {
-    position: fixed;
-    bottom: 25px;
-    right: 25px;
-
-    z-index: 99999;
-
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-}
-
-/* MUSIC BUTTON */
-#music-button {
-    width: 52px;
-    height: 52px;
-
-    border: 1px solid rgba(255, 253, 163, 0.5);
-    border-radius: 50%;
-
-    background: #e9e2d6;
-    color: #24572f;
-
-    font-size: 22px;
-
-    cursor: pointer;
-
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
-
-    transition: 0.3s ease;
-}
-
-#music-button:hover {
-    background: #fffda3;
-    transform: translateY(-4px);
-}
-
-/* DROP-UP MENU */
-.music-dropdown {
-    width: 260px;
-
-    margin-bottom: 12px;
-    padding: 17px;
-
-    background: rgba(233, 226, 214, 0.97);
-
-    border: 1px solid rgba(255, 253, 163, 0.7);
-    border-radius: 8px;
-
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
-
-    transform-origin: bottom right;
-
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-
-    transform: translateY(15px) scale(0.95);
-
-    transition: 0.25s ease;
-}
-
-/* OPEN MENU */
-.music-dropdown.show {
-    opacity: 1;
-    visibility: visible;
-    pointer-events: auto;
-
-    transform: translateY(0) scale(1);
-}
-
-/* HEADER */
-.music-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    color: #557348;
-
-    font-size: 9px;
-    font-weight: bold;
-    letter-spacing: 2px;
-
-    padding-bottom: 10px;
-    border-bottom: 1px solid rgba(36, 87, 47, 0.2);
 }
 
 .site-footer {

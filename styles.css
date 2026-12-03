@@ -47,24 +47,12 @@ body::before {
     align-items: center;
     justify-content: right;
 
-
     z-index: 100;
 }
 
 .site-label {
     font-size: 9px;
     letter-spacing: 1.5px;
-    right: 0;
-}
-
-.site-header nav {
-    display: flex;
-    gap: 30px;
-}
-
-.site-header a, .site-label{
-    text-decoration: none;
-    color: #e9e2d6;
 }
 
 /* LOGIN OVERLAY */
